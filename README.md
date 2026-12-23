@@ -29,7 +29,7 @@ Each of these held up after accounting for the weaker 2026 field, and again when
 
 ## Team by Team comparisons
 
-An interactive, visual look at team by team differences in approaches between the two World Cups is present at [link](https://vikramsardana.github.io/world-cup-analysis/). Some notable changes were
+An interactive, visual look at team by team differences in approaches between the two World Cups is present [here](https://vikramsardana.github.io/world-cup-analysis/team-profiles/). Some notable changes were
 * England defended deeper and much tighter. They spent 25.0% of ball-in-play time in a low block, up from 14.2%, while the field went from 19.1% to 23.2%. In that low block, their deepest and highest outfield players were 18.3 m apart, down from 25.2 m (field: 25.2 m to 22.5 m). All eight of England's 2026 matches were more compact than any of their five in 2022.
 * In an average match France took 59% of their corners short, up from 10% and the most of any team in 2026. The field barely moved (20% to 19%). Spain, who favored short corners the most in 2022 (61%), did so only 23% of the time.
 * Twenty of the 26 returning teams spent more time in a low block, led by Saudi Arabia, which went from 13.7% to 30.7% of ball-in-play time (field: 19.1% to 23.2%). Six spent less time in a low block this World Cup. France (16.6% to 11.6%) and Uruguay (22.0% to 13.3%) did so against opponents about as strong as in 2022. Canada's 4.4% was the lowest of all 48 teams, though its opponents were much weaker than in 2022 (due to being a 2026 host nation with a favorable draw).
