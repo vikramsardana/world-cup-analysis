@@ -109,7 +109,7 @@ Did the elite teams, when facing underdogs, tend to face the same strategy over 
 
 I analyzed this by looking at matches across the two World Cups between one of the elite teams and an underdog team, which I defined as any other team whose pre-tournament Elo rating was at least 100 points below the elite team's (at that gap, the stronger team has an expected result of 0.64).
 That leaves out the 7 matches between two elite teams and 5 closer ones, such as Denmark v France in 2022 and Norway v Brazil in 2026.
-Each underdog was compared with its own matches against non-elite teams at the same World Cup, with a minimum of two eligible matches, which excluded Costa Rice (2022).
+Each underdog was compared with its own matches against non-elite teams at the same World Cup, with a minimum of two eligible matches, which excluded Costa Rica (2022).
 That left 51 matches, with a median gap of 268 points.
 Here I used the same 20 stats as above, the ones that reflect a team's own choices. I looked separately at a few stats from out of possession, where a team is more reactive to their opponent.
 
