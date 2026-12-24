@@ -1,5 +1,7 @@
 # Four More Years: A comparison between the 2022 and 2026 World Cups
 
+For a link to the data visualization, click [here](https://vikramsardana.github.io/world-cup-analysis/team-profiles/)
+
 The World Cup is the pinnacle of international football, with the stakes heightened by the long break leading to a short number of matches.
 Years of strategizing, media hype, and grueling qualification battles can come crashing down in 180 minutes (plus stoppage time).
 
