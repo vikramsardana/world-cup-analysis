@@ -113,7 +113,8 @@ def main():
         "GitHub's heading markup changed; update HEADING in build.py"
 
     title = plain(re.search(r"<h1[^>]*>(.*?)</h1>", body, re.S).group(1))
-    desc = plain(re.search(r"<p>(.*?)</p>", body, re.S).group(1))
+    # Link previews use the first paragraph without a link (skipping the "click here" line).
+    desc = plain(next(p for p in re.findall(r"<p>(.*?)</p>", body, re.S) if "<a " not in p))
 
     page = TEMPLATE
     for key, value in (("__TITLE__", html.escape(title)), ("__DESC__", html.escape(desc)),
